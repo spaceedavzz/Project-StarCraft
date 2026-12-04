@@ -39,7 +39,7 @@ crafts and saves keep working).
   measurements from the Starship Expansion Project (SEP). No SEP files are included.
 - Not affiliated with SpaceX.
 
-You can go to our [Discord](https://discord.gg/zcpjqQGWV) if you need help with the mod.
+You can go to our [Discord](https://discord.gg/H83VexZ78R) if you need help with the mod.
 
 ## License
 
