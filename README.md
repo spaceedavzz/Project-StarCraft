@@ -1,4 +1,4 @@
-# Project StarCraft
+<img width="1056" height="296" alt="image" src="https://github.com/user-attachments/assets/4959969d-0735-4a5d-9187-8f829f53a485" /># Project StarCraft
 
 A fully reusable super heavy launch system for Kerbal Space Program 1.12.x, by KAESA: the StarCraft ship, the Super
 Massive booster and the Gigazilla catch tower. The rework of KAESA StarCraft 1.0 (internal names unchanged, so old
@@ -38,6 +38,7 @@ crafts and saves keep working).
 - Rebuilt from public SpaceX and NASA references; some of the layout follows KAESA StarCraft 1.0, which used reference
   measurements from the Starship Expansion Project (SEP). No SEP files are included.
 - Not affiliated with SpaceX.
+You can go to our [Discord](https://discord.gg/zcpjqQGWV) if you need help with the mod
 
 ## License
 
