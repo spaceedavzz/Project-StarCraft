@@ -38,7 +38,8 @@ crafts and saves keep working).
 - Rebuilt from public SpaceX and NASA references; some of the layout follows KAESA StarCraft 1.0, which used reference
   measurements from the Starship Expansion Project (SEP). No SEP files are included.
 - Not affiliated with SpaceX.
-You can go to our [Discord](https://discord.gg/zcpjqQGWV) if you need help with the mod
+
+You can go to our [Discord](https://discord.gg/zcpjqQGWV) if you need help with the mod.
 
 ## License
 
