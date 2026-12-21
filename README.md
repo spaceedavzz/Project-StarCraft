@@ -5,7 +5,7 @@ Massive booster and the Gigazilla catch tower. The rework of KAESA StarCraft 1.0
 crafts and saves keep working).
 
 ![Globelink deploy](images/MedalTVKerbalSpaceProgram20261221170942532.png)
-(photo from KAESA STARCRAFT old mod by Bob Kerman)
+(photo from Project Starcraft Build 21C by bob kerman soyuz)
 
 ## Features
 
