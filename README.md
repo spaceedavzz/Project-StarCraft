@@ -41,6 +41,9 @@ crafts and saves keep working).
 
 You can go to our [Discord](https://discord.gg/H83VexZ78R) if you need help with the mod.
 
+### Known issues
+- **SV-3 Crewed nose:** the interior may stay visible through the hull after leaving IVA. Possible conflict with **JSI Advanced Transparent Pods** (not confirmed yet), so using both together is not recommended for now.
+
 ## License
 
 Plugin code: [MIT](LICENSE.txt). Everything else: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
