@@ -9,7 +9,7 @@ ship, the **Super Massive** booster and the **Gigazilla** tower that catches it.
 **[Download on SpaceDock](https://spacedock.info/mod/4874)** · [GitHub releases](https://github.com/spaceedavzz/Project-StarCraft/releases) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/H83VexZ78R)
 
 **2.0 is a very big update, and many of the new parts have had little or no flight testing yet.** Found a bug? Please open an
-issue on [GitHub](https://github.com/spaceedavzz/Project-StarCraft/issues) with a screenshot and your `KSP.log`.
+issue with a screenshot and your `KSP.log`.
 
 ## What's inside
 
